@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FIFA World Cup 2026 — Advanced Fan Hub Hub</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-trophy text-gold"></i>
+                <span>WC<span class="text-gold">2026</span></span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#matches">Fixtures</a></li>
+                <li><a href="#teams">Contenders</a></li>
+                <li><a href="#standings">Standings</a></li>
+                <li><a href="#fanzone">Fan Zone</a></li>
+                <li><a href="#analytics">Analytics</a></li>
+            </ul>
+            <div class="search-box">
+                <input type="text" id="team-search" placeholder="Search 48 nations...">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+        </div>
+    </nav>
+
+    <header id="home" class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="container hero-grid-wrapper">
+            <div class="hero-content">
+                <span class="badge">The 48-Team Era Has Arrived</span>
+                <h1>Where the World <span class="text-gold">Comes to Play</span></h1>
+
+                <div class="countdown-container">
+                    <div class="countdown-box"><span id="days">00</span>
+                        <p>Days</p>
+                    </div>
+                    <div class="countdown-box"><span id="hours">00</span>
+                        <p>Hours</p>
+                    </div>
+                    <div class="countdown-box"><span id="minutes">00</span>
+                        <p>Mins</p>
+                    </div>
+                    <div class="countdown-box"><span id="seconds">00</span>
+                        <p>Secs</p>
+                    </div>
+                </div>
+                <a href="#matches" class="btn-primary">View Match Schedule</a>
+            </div>
+
+            <div class="hero-3d-viewport glass">
+                <div class="canvas-loading-placeholder">
+                    <i class="fa-solid fa-spinner fa-spin text-gold"></i>
+                    <p>Initializing 3D Trophy Render...</p>
+                </div>
+                <iframe title="FIFA World Cup Trophy"
+                    src="https://sketchfab.com/models/0a5cbb458b98424682037bd6f42b31e1/embed?autostart=1&preload=1&ui_controls=0&ui_infos=0&ui_watermark=0&theme=dark"
+                    allow="autoplay; fullscreen; xr-spatial-tracking" execution-while-out-of-viewport
+                    execution-while-not-rendered web-share>
+                </iframe>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="matches" class="section-padding">
+            <h2 class="section-title"><i class="fa-solid fa-satellite-dish text-blue"></i> Live Scoreboard & Fixtures
+            </h2>
+            <div id="match-fixtures-container" class="match-grid">
+            </div>
+        </section>
+
+        <section id="teams" class="section-padding">
+            <h2 class="section-title"><i class="fa-solid fa-earth-americas text-gold"></i> Qualified Contenders</h2>
+            <p class="subtitle">Click on any nation's card to load real-time squad logistics, tactical player form
+                profiles, and seeding charts.</p>
+            <div id="teams-wrapper" class="teams-grid">
+            </div>
+        </section>
+
+        <section id="standings" class="section-padding">
+            <h2 class="section-title"><i class="fa-solid fa-list-ol text-blue"></i> Group Stage Standings Matrix</h2>
+            <div class="table-container glass">
+                <table class="standings-table">
+                    <thead>
+                        <tr>
+                            <th>Pos</th>
+                            <th>National Team</th>
+                            <th>P</th>
+                            <th>W</th>
+                            <th>D</th>
+                            <th>L</th>
+                            <th>GD</th>
+                            <th>Pts</th>
+                        </tr>
+                    </thead>
+                    <tbody id="leaderboard-body">
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="fanzone" class="section-padding">
+            <h2 class="section-title"><i class="fa-solid fa-heart-pulse text-gold"></i> Global Fan Engagement Zone</h2>
+            <div class="grid-2col">
+                <div class="fan-poll-card glass">
+                    <h3>Who is Your Tournament Favorite?</h3>
+                    <p class="subtitle" style="margin-bottom: 15px;">Cast your vote. Live decentralized telemetry is
+                        updated globally.</p>
+                    <div id="poll-options-container">
+                    </div>
+                    <div id="poll-results-container" class="hidden">
+                    </div>
+                </div>
+
+                <div class="predictor-card glass">
+                    <h3>Predictive Outcome Analytics</h3>
+                    <p class="subtitle" style="margin-bottom: 15px;">Lock in your predictions for the upcoming matches
+                        to climb the community rank table.</p>
+                    <div id="predictor-match-display">
+                    </div>
+                </div>
+            </div>
+
+            <div class="community-board glass section-padding" style="margin-top: 30px;">
+                <h3><i class="fa-regular fa-comments text-blue"></i> Worldwide Fan Bulletin Stream</h3>
+                <div id="chat-stream" class="chat-box">
+                </div>
+                <form id="chat-form" class="chat-input-area">
+                    <input type="text" id="chat-input" placeholder="Type an update or comment as @FanHubUser..."
+                        required autocomplete="off">
+                    <button type="submit" class="btn-send"><i class="fa-solid fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </section>
+
+        <section id="analytics" class="section-padding" style="margin-bottom: 60px;">
+            <h2 class="section-title"><i class="fa-solid fa-chart-line text-blue"></i> Individual Performance Metrics
+            </h2>
+            <div class="stats-grid">
+                <div class="stat-card glass">
+                    <h4><i class="fa-solid fa-shoe-prints text-gold"></i> Golden Boot Frontrunners</h4>
+                    <ul id="top-scorers-list" class="stats-list">
+                    </ul>
+                </div>
+                <div class="stat-card glass">
+                    <h4><i class="fa-solid fa-mitten text-gold"></i> Golden Glove Sheet Ledger</h4>
+                    <ul id="clean-sheets-list" class="stats-list">
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="team-modal" class="modal hidden">
+        <div class="modal-content glass">
+            <span id="close-modal" class="close-modal-btn">&times;</span>
+            <div id="modal-data-body">
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+    <div id="notification-center"></div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
+</body>
+
+</html>
